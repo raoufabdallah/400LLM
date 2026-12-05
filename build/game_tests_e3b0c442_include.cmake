@@ -1,0 +1,5 @@
+if(EXISTS "/Users/raoufabdallah0909/400LLM/build/game_tests_e3b0c442_tests.cmake")
+  include("/Users/raoufabdallah0909/400LLM/build/game_tests_e3b0c442_tests.cmake")
+else()
+  add_test(game_tests_NOT_BUILT game_tests_NOT_BUILT)
+endif()

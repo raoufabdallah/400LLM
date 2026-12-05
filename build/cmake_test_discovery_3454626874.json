@@ -1,0 +1,38 @@
+{
+  "tests": 4,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "CardComparason",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "HigherRankWins",
+          "file": "\/Users\/raoufabdallah0909\/400LLM\/tests\/test_cards.cpp",
+          "line": 5
+        }
+      ]
+    },
+    {
+      "name": "CardComparison",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "HeartsBeatsOtherSuits",
+          "file": "\/Users\/raoufabdallah0909\/400LLM\/tests\/test_cards.cpp",
+          "line": 15
+        },
+        {
+          "name": "LeadSuitBeatsOffSuit",
+          "file": "\/Users\/raoufabdallah0909\/400LLM\/tests\/test_cards.cpp",
+          "line": 25
+        },
+        {
+          "name": "OffSuitDoesNotBeatCurrentWinner",
+          "file": "\/Users\/raoufabdallah0909\/400LLM\/tests\/test_cards.cpp",
+          "line": 35
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+Start testing: Dec 05 11:26 EET
+----------------------------------------------------------
+1/4 Testing: CardComparason.HigherRankWins
+1/4 Test: CardComparason.HigherRankWins
+Command: "/Users/raoufabdallah0909/400LLM/build/game_tests" "--gtest_filter=CardComparason.HigherRankWins" "--gtest_also_run_disabled_tests"
+Directory: /Users/raoufabdallah0909/400LLM/build
+"CardComparason.HigherRankWins" start time: Dec 05 11:26 EET
+Output:
+----------------------------------------------------------
+Running main() from /Users/raoufabdallah0909/400LLM/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CardComparason.HigherRankWins
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CardComparason
+[ RUN      ] CardComparason.HigherRankWins
+[       OK ] CardComparason.HigherRankWins (0 ms)
+[----------] 1 test from CardComparason (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CardComparason.HigherRankWins" end time: Dec 05 11:26 EET
+"CardComparason.HigherRankWins" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: CardComparison.HeartsBeatsOtherSuits
+2/4 Test: CardComparison.HeartsBeatsOtherSuits
+Command: "/Users/raoufabdallah0909/400LLM/build/game_tests" "--gtest_filter=CardComparison.HeartsBeatsOtherSuits" "--gtest_also_run_disabled_tests"
+Directory: /Users/raoufabdallah0909/400LLM/build
+"CardComparison.HeartsBeatsOtherSuits" start time: Dec 05 11:26 EET
+Output:
+----------------------------------------------------------
+Running main() from /Users/raoufabdallah0909/400LLM/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CardComparison.HeartsBeatsOtherSuits
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CardComparison
+[ RUN      ] CardComparison.HeartsBeatsOtherSuits
+[       OK ] CardComparison.HeartsBeatsOtherSuits (0 ms)
+[----------] 1 test from CardComparison (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CardComparison.HeartsBeatsOtherSuits" end time: Dec 05 11:26 EET
+"CardComparison.HeartsBeatsOtherSuits" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: CardComparison.LeadSuitBeatsOffSuit
+3/4 Test: CardComparison.LeadSuitBeatsOffSuit
+Command: "/Users/raoufabdallah0909/400LLM/build/game_tests" "--gtest_filter=CardComparison.LeadSuitBeatsOffSuit" "--gtest_also_run_disabled_tests"
+Directory: /Users/raoufabdallah0909/400LLM/build
+"CardComparison.LeadSuitBeatsOffSuit" start time: Dec 05 11:26 EET
+Output:
+----------------------------------------------------------
+Running main() from /Users/raoufabdallah0909/400LLM/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CardComparison.LeadSuitBeatsOffSuit
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CardComparison
+[ RUN      ] CardComparison.LeadSuitBeatsOffSuit
+[       OK ] CardComparison.LeadSuitBeatsOffSuit (0 ms)
+[----------] 1 test from CardComparison (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"CardComparison.LeadSuitBeatsOffSuit" end time: Dec 05 11:26 EET
+"CardComparison.LeadSuitBeatsOffSuit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: CardComparison.OffSuitDoesNotBeatCurrentWinner
+4/4 Test: CardComparison.OffSuitDoesNotBeatCurrentWinner
+Command: "/Users/raoufabdallah0909/400LLM/build/game_tests" "--gtest_filter=CardComparison.OffSuitDoesNotBeatCurrentWinner" "--gtest_also_run_disabled_tests"
+Directory: /Users/raoufabdallah0909/400LLM/build
+"CardComparison.OffSuitDoesNotBeatCurrentWinner" start time: Dec 05 11:26 EET
+Output:
+----------------------------------------------------------
+Running main() from /Users/raoufabdallah0909/400LLM/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CardComparison.OffSuitDoesNotBeatCurrentWinner
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CardComparison
+[ RUN      ] CardComparison.OffSuitDoesNotBeatCurrentWinner
+[       OK ] CardComparison.OffSuitDoesNotBeatCurrentWinner (0 ms)
+[----------] 1 test from CardComparison (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"CardComparison.OffSuitDoesNotBeatCurrentWinner" end time: Dec 05 11:26 EET
+"CardComparison.OffSuitDoesNotBeatCurrentWinner" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 05 11:26 EET
