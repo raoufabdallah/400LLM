@@ -1,6 +1,7 @@
 
 #ifndef GAME_HPP
 #define GAME_HPP
+#include <vector>
 
 enum class Suit {
     Hearts,
@@ -37,5 +38,8 @@ const Card& compareCards(
     const Card& card2,
     Suit leadSuit
 );
+
+std::vector<Card> shuffleDeck();
+std::vector<std::vector<Card>> dealCards(const std::vector<Card>& deck);
 
 #endif

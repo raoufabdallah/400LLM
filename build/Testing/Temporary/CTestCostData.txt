@@ -1,6 +1,6 @@
 game_tests_NOT_BUILT 0 0
-CardComparason.HigherRankWins 1 0.00620583
-CardComparison.HeartsBeatsOtherSuits 1 0.0060465
-CardComparison.LeadSuitBeatsOffSuit 1 0.044314
-CardComparison.OffSuitDoesNotBeatCurrentWinner 1 0.0875405
+CardComparason.HigherRankWins 2 0.00575117
+CardComparison.HeartsBeatsOtherSuits 2 0.00235521
+CardComparison.LeadSuitBeatsOffSuit 2 0.00262383
+CardComparison.OffSuitDoesNotBeatCurrentWinner 2 0.00259433
 ---

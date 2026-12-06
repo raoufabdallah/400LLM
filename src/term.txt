@@ -1,0 +1,7 @@
+to run main (cmake):
+cmake --build build
+./build/tarneeb
+
+to run tests (cmake):
+cmake --build build
+ctest --test-dir build --output-on-failure
