@@ -31,15 +31,21 @@ struct Card {
     Rank rank;
 };
 
-void printCard(const Card& card);
+struct Player {
+    int id;
+    int team;
+    std::vector<Card> hand;
+    int score = 0;
+};
 
+void printCard(const Card& card);
 const Card& compareCards(
     const Card& card1,
     const Card& card2,
     Suit leadSuit
 );
-
 std::vector<Card> shuffleDeck();
-std::vector<std::vector<Card>> dealCards(const std::vector<Card>& deck);
+std::vector<Player> createPlayers();
+std::vector<Player> dealCards(const std::vector<Card>& deck, std::vector<Player>& players);
 
 #endif

@@ -86,17 +86,33 @@ CMakeFiles/game.dir/src/game.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/game.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/raoufabdallah0909/400LLM/src/game.cpp -o CMakeFiles/game.dir/src/game.cpp.s
 
+CMakeFiles/game.dir/src/bidding.cpp.o: CMakeFiles/game.dir/flags.make
+CMakeFiles/game.dir/src/bidding.cpp.o: /Users/raoufabdallah0909/400LLM/src/bidding.cpp
+CMakeFiles/game.dir/src/bidding.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/raoufabdallah0909/400LLM/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/game.dir/src/bidding.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/bidding.cpp.o -MF CMakeFiles/game.dir/src/bidding.cpp.o.d -o CMakeFiles/game.dir/src/bidding.cpp.o -c /Users/raoufabdallah0909/400LLM/src/bidding.cpp
+
+CMakeFiles/game.dir/src/bidding.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/bidding.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/raoufabdallah0909/400LLM/src/bidding.cpp > CMakeFiles/game.dir/src/bidding.cpp.i
+
+CMakeFiles/game.dir/src/bidding.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/bidding.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/raoufabdallah0909/400LLM/src/bidding.cpp -o CMakeFiles/game.dir/src/bidding.cpp.s
+
 # Object files for target game
 game_OBJECTS = \
-"CMakeFiles/game.dir/src/game.cpp.o"
+"CMakeFiles/game.dir/src/game.cpp.o" \
+"CMakeFiles/game.dir/src/bidding.cpp.o"
 
 # External object files for target game
 game_EXTERNAL_OBJECTS =
 
 libgame.a: CMakeFiles/game.dir/src/game.cpp.o
+libgame.a: CMakeFiles/game.dir/src/bidding.cpp.o
 libgame.a: CMakeFiles/game.dir/build.make
 libgame.a: CMakeFiles/game.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/raoufabdallah0909/400LLM/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libgame.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/raoufabdallah0909/400LLM/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX static library libgame.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/game.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/game.dir/link.txt --verbose=$(VERBOSE)
 

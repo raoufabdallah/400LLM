@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/Users/raoufabdallah0909/400LLM/src/bidding.cpp" "CMakeFiles/game.dir/src/bidding.cpp.o" "gcc" "CMakeFiles/game.dir/src/bidding.cpp.o.d"
   "/Users/raoufabdallah0909/400LLM/src/game.cpp" "CMakeFiles/game.dir/src/game.cpp.o" "gcc" "CMakeFiles/game.dir/src/game.cpp.o.d"
   )
 

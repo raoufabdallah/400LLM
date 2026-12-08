@@ -287,6 +287,30 @@ install_prep/all: cmake_check_build_system
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 install_prep/all
 .PHONY : install_prep/all
 
+src/bidding.o: src/bidding.cpp.o
+.PHONY : src/bidding.o
+
+# target to build an object file
+src/bidding.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/game.dir/build.make CMakeFiles/game.dir/src/bidding.cpp.o
+.PHONY : src/bidding.cpp.o
+
+src/bidding.i: src/bidding.cpp.i
+.PHONY : src/bidding.i
+
+# target to preprocess a source file
+src/bidding.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/game.dir/build.make CMakeFiles/game.dir/src/bidding.cpp.i
+.PHONY : src/bidding.cpp.i
+
+src/bidding.s: src/bidding.cpp.s
+.PHONY : src/bidding.s
+
+# target to generate assembly for a file
+src/bidding.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/game.dir/build.make CMakeFiles/game.dir/src/bidding.cpp.s
+.PHONY : src/bidding.cpp.s
+
 src/game.o: src/game.cpp.o
 .PHONY : src/game.o
 
@@ -379,6 +403,9 @@ help:
 	@echo "... gtest"
 	@echo "... gtest_main"
 	@echo "... tarneeb"
+	@echo "... src/bidding.o"
+	@echo "... src/bidding.i"
+	@echo "... src/bidding.s"
 	@echo "... src/game.o"
 	@echo "... src/game.i"
 	@echo "... src/game.s"

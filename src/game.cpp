@@ -1,5 +1,5 @@
-
 #include "game.hpp"
+#include "bidding.hpp"
 #include <iostream>
 #include <vector>
 #include <random>
@@ -7,7 +7,7 @@
 std::vector<Card> shuffleDeck() {
     std::vector<Card> deck;
 
-    for (int i = 0; i < 4; i++) {
+    for (int i = 0; i < 4; ++i) {
         for (int j = 2; j <= 14; j++) {
             deck.push_back({
                 static_cast<Suit>(i),
@@ -31,22 +31,35 @@ bool sortCards(const Card& a, const Card& b) {
     return a.rank > b.rank;
 }
 
-std::vector<std::vector<Card>> dealCards(const std::vector<Card>& deck) {
+std::vector<Player> createPlayers() {
+    std::vector<Player> players(4);
+
+    for (int i = 0; i < 4; ++i) {
+        players[i].id = i;
+        if (i%2 == 0) {
+            players[i].team = 0;
+        } else {
+            players[i].team = 1;
+        }
+    }
+
+    return players;
+}
+
+std::vector<Player> dealCards(const std::vector<Card>& deck, std::vector<Player>& players) {
     const int numPlayers = 4;
     const int cardsPerPlayer = 13;
-
-    std::vector<std::vector<Card>> players(numPlayers);
 
     size_t cardIndex = 0;
 
     for (int i = 0; i < numPlayers; ++i) {
         for (int j = 0; j < cardsPerPlayer; ++j) {
-            players[i].push_back(deck[cardIndex++]);
+            players[i].hand.push_back(deck[cardIndex++]);
         }
     }
 
     for (int i = 0; i < numPlayers; ++i) {
-        sort(players[i].begin(), players[i].end(), sortCards);
+        sort(players[i].hand.begin(), players[i].hand.end(), sortCards);
     }
 
     return players;

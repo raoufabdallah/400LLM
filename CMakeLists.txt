@@ -16,7 +16,7 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(googletest)
 
 # Game engine
-add_library(game src/game.cpp)
+add_library(game src/game.cpp src/bidding.cpp)
 target_include_directories(game PUBLIC include)
 
 # Main program

@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/game.dir/src/bidding.cpp.o"
+  "CMakeFiles/game.dir/src/bidding.cpp.o.d"
   "CMakeFiles/game.dir/src/game.cpp.o"
   "CMakeFiles/game.dir/src/game.cpp.o.d"
   "libgame.a"

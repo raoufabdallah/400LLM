@@ -843,10 +843,13 @@ CMakeFiles/tarneeb.dir/src/main.cpp.o: /Users/raoufabdallah0909/400LLM/src/main.
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h \
+  /Users/raoufabdallah0909/400LLM/include/bidding.hpp \
   /Users/raoufabdallah0909/400LLM/include/game.hpp
 
 
 /Users/raoufabdallah0909/400LLM/include/game.hpp:
+
+/Users/raoufabdallah0909/400LLM/include/bidding.hpp:
 
 /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h:
 
